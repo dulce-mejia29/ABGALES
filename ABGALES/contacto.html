@@ -1,0 +1,475 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contacto | ABGALES Escuela de Natación</title>
+
+    <meta name="description" content="Contacta con ABGALES, consulta nuestras sucursales y solicita información sobre los programas de natación.">
+
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body id="inicio">
+
+    <!-- ================= ENCABEZADO ================= -->
+    <header>
+
+        <div class="logo-container">
+
+            <img src="WhatsApp Image 2026-11-02 at 11.11.43 PM.jpeg"
+                 alt="Logotipo de ABGALES"
+                 class="logo-imagen">
+
+            <div class="logo-text">
+                <h1>ABGALES</h1>
+                <span>Escuela de Natación</span>
+            </div>
+
+        </div>
+
+        <button class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Abrir menú"
+                aria-expanded="false"
+                aria-controls="nav-menu">
+            ☰
+        </button>
+
+        <nav id="nav-menu">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="programas.html">Programas</a></li>
+                <li><a href="horarios.html">Horarios y costos</a></li>
+                <li><a href="beneficios.html">Beneficios</a></li>
+                <li><a href="instalaciones.html">Instalaciones</a></li>
+                <li><a href="sucursales.html">Sucursales</a></li>
+                <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- ================= PORTADA ================= -->
+        <section class="hero">
+
+            <span class="hero-etiqueta">
+                ESTAMOS PARA AYUDARTE
+            </span>
+
+            <h2>Contáctanos</h2>
+
+            <p>
+                ¿Quieres aprender a nadar o conocer nuestros programas?
+                Encuentra aquí nuestra información de contacto y
+                solicita más detalles sobre nuestros servicios.
+            </p>
+
+            <div class="hero-botones">
+
+                <a href="#contacto" class="btn">
+                    Solicitar información
+                </a>
+
+                <a href="sucursales.html" class="btn btn-secundario">
+                    Ver sucursales
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- ================= CONTACTO ================= -->
+        <section id="contacto" class="section contacto">
+
+            <p class="subtitulo-seccion">
+                ESTAMOS PARA AYUDARTE
+            </p>
+
+            <h2 class="section-title">
+                ¡Ponte en contacto con nosotros!
+            </h2>
+
+            <p class="descripcion-seccion">
+                Conoce nuestras sucursales y solicita información
+                sobre las clases, programas y servicios de ABGALES.
+                También puedes consultar la posibilidad de tomar
+                una clase de prueba.
+            </p>
+
+            <div class="contacto-grid">
+
+                <!-- INFORMACIÓN DE CONTACTO -->
+                <div class="contacto-info">
+
+                    <!-- SUCURSAL TOLUCA -->
+                    <div class="contacto-item">
+
+                        <span class="contacto-icono">📍</span>
+
+                        <div>
+
+                            <h3>Sucursal Toluca</h3>
+
+                            <p>
+                                Instituto Literario #421,
+                                Colonia 05 de Mayo,
+                                Toluca, Estado de México,
+                                C.P. 50090.
+                            </p>
+
+                            <p>
+                                <strong>Teléfono:</strong>
+                                (722) 624 25 32
+                            </p>
+
+                            <a href="https://www.abgales.com/toluca"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <!-- SUCURSAL METEPEC -->
+                    <div class="contacto-item">
+
+                        <span class="contacto-icono">📍</span>
+
+                        <div>
+
+                            <h3>Sucursal Metepec</h3>
+
+                            <p>
+                                Av. Estado de México #3813,
+                                Colonia San Gaspar Tlahuelilpan,
+                                Metepec, Estado de México,
+                                C.P. 52147.
+                            </p>
+
+                            <p>
+                                <strong>Teléfono:</strong>
+                                (722) 937 16 65
+                            </p>
+
+                            <a href="https://www.abgales.com/metepec"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                            </a>
+
+                        </div>
+
+                    </div>
+                <!-- ================= FORMULARIO ================= -->
+                <form
+                    class="contacto-form"
+                    id="formulario-contacto"
+                >
+
+                    <h3>Solicita información</h3>
+
+                    <p>
+                        Completa los siguientes datos para indicarnos
+                        qué información necesitas.
+                    </p>
+
+                    <label for="nombre">
+                        Nombre completo
+                    </label>
+
+                    <input
+                        type="text"
+                        id="nombre"
+                        name="nombre"
+                        placeholder="Escribe tu nombre"
+                        autocomplete="name"
+                        required
+                    >
+
+                    <label for="correo">
+                        Correo electrónico
+                    </label>
+
+                    <input
+                        type="email"
+                        id="correo"
+                        name="correo"
+                        placeholder="ejemplo@correo.com"
+                        autocomplete="email"
+                        required
+                    >
+
+                    <label for="telefono">
+                        Número de teléfono
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="telefono"
+                        name="telefono"
+                        placeholder="Escribe tu teléfono"
+                        autocomplete="tel"
+                        required
+                    >
+
+                    <label for="sucursal">
+                        Sucursal de interés
+                    </label>
+
+                    <select
+                        id="sucursal"
+                        name="sucursal"
+                        required
+                    >
+
+                        <option value="">
+                            Selecciona una sucursal
+                        </option>
+
+                        <option value="Toluca">
+                            ABGALES Toluca
+                        </option>
+
+                        <option value="Metepec">
+                            ABGALES Metepec
+                        </option>
+
+                    </select>
+
+                    <label for="programa">
+                        Programa de interés
+                    </label>
+
+                    <select
+                        id="programa"
+                        name="programa"
+                        required
+                    >
+
+                        <option value="">
+                            Selecciona un programa
+                        </option>
+
+                        <option value="Enseñanza Acuática Básica">
+                            Enseñanza Acuática Básica
+                        </option>
+
+                        <option value="Escuela de los Estilos">
+                            Escuela de los Estilos
+                        </option>
+
+                        <option value="Programa Competitivo">
+                            Programa Competitivo
+                        </option>
+
+                        <option value="Equipo Representativo">
+                            Equipo Representativo
+                        </option>
+
+                        <option value="Alto Rendimiento">
+                            Alto Rendimiento
+                        </option>
+
+                        <option value="Líderes">
+                            Líderes
+                        </option>
+
+                    </select>
+
+                    <label for="mensaje">
+                        Tu mensaje
+                    </label>
+
+                    <textarea
+                        id="mensaje"
+                        name="mensaje"
+                        placeholder="Escribe tus dudas o comentarios..."
+                        required
+                    ></textarea>
+
+                    <button type="submit">
+                        Enviar solicitud ✉️
+                    </button>
+
+                    <p
+                        id="mensaje-formulario"
+                        role="status"
+                        aria-live="polite"
+                    ></p>
+
+                    <small class="nota-formulario">
+                        Este formulario es una demostración académica.
+                        No envía información a ABGALES. Para recibir
+                        solicitudes reales se necesita conectar
+                        un servicio de recepción de datos.
+                    </small>
+
+                </form>
+
+            </div>
+
+            <a href="#inicio" class="volver-inicio">
+                ↑ Volver al inicio
+            </a>
+
+        </section>
+
+        <!-- ================= AVISO DE PRIVACIDAD ================= -->
+        <section id="aviso-privacidad" class="section">
+
+            <p class="subtitulo-seccion">
+                PROTECCIÓN DE DATOS
+            </p>
+
+            <h2 class="section-title">
+                Aviso de Privacidad
+            </h2>
+
+            <p class="descripcion-seccion">
+                Este sitio web forma parte de un proyecto académico
+                sobre la Escuela de Natación ABGALES.
+            </p>
+
+            <p class="descripcion-seccion">
+                El formulario incluido en esta página funciona
+                únicamente como demostración y no está conectado
+                con los sistemas oficiales de la escuela.
+            </p>
+
+            <p class="descripcion-seccion">
+                Para consultar el aviso de privacidad oficial y
+                conocer el tratamiento de los datos personales,
+                visita la página oficial de ABGALES.
+            </p>
+
+            <a href="https://www.abgales.com/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="card-link">
+            </a>
+
+            <a href="#inicio" class="volver-inicio">
+                ↑ Volver al inicio
+            </a>
+
+        </section>
+
+        <!-- ================= TÉRMINOS Y CONDICIONES ================= -->
+        <section id="terminos-condiciones" class="section">
+
+            <p class="subtitulo-seccion">
+                INFORMACIÓN IMPORTANTE
+            </p>
+
+            <h2 class="section-title">
+                Términos y Condiciones
+            </h2>
+
+            <p class="descripcion-seccion">
+                Esta página tiene fines informativos y académicos.
+                No representa un sistema oficial de inscripción
+                ni sustituye la información proporcionada
+                directamente por ABGALES.
+            </p>
+
+            <p class="descripcion-seccion">
+                Los horarios, costos, requisitos y disponibilidad
+                de los programas deben confirmarse directamente
+                con la sucursal correspondiente.
+            </p>
+
+            <p class="descripcion-seccion">
+                Los nombres y la información de ABGALES se utilizan
+                para identificar la escuela objeto de este proyecto.
+            </p>
+
+            <a href="https://www.abgales.com/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="card-link">
+            </a>
+
+            <a href="#inicio" class="volver-inicio">
+                ↑ Volver al inicio
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- ================= PIE DE PÁGINA ================= -->
+    <footer>
+
+        <div class="footer-grid">
+
+            <div class="footer-col">
+
+                <div class="footer-marca">
+
+                    <img
+                        src="WhatsApp Image 2026-11-02 at 11.11.43 PM.jpeg"
+                        alt="Logo ABGALES"
+                        class="footer-logo"
+                    >
+
+                    <h4>ABGALES</h4>
+
+                </div>
+
+                <p>
+                    Escuela de natación para la vida real.
+                </p>
+
+            </div>
+
+            <div class="footer-col">
+
+                <h4>Explora</h4>
+
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="programas.html">Programas</a></li>
+                    <li><a href="beneficios.html">Beneficios</a></li>
+                </ul>
+
+            </div>
+
+            <div class="footer-col">
+
+                <h4>Información</h4>
+
+                <ul>
+                    <li><a href="horarios.html">Horarios y costos</a></li>
+                    <li><a href="instalaciones.html">Instalaciones</a></li>
+                    <li><a href="sucursales.html">Sucursales</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+
+            </div>
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 ABGALES. Proyecto escolar.
+            </p>
+
+            <p class="footer-frase">
+                Natación para la vida real.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js" defer></script>
+
+</body>
+</html>
